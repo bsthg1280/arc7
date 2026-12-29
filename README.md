@@ -4,7 +4,7 @@
 
 <h1 align="center">Arc7 — Trình Nén & Giải Nén 7-Zip Chuyên Dụng</h1>
 
-**Arc7** là ứng dụng GUI **GTK4 + Libadwaita** thuần GNOME Wayland (đồng bộ Liquid Glass với `MacTahoe-Dark`, icon màu `McMojave-circle` và nút cửa sổ hệ thống), kết hợp trải nghiệm tinh gọn của **MacPacker**, **Keka**, **Bandizip** và **KDE Ark** trên nền **`7zip 26.06` + `rar`/`unrar` + `tar` + `zstd`**.
+**Arc7** là ứng dụng GUI **GTK4 + Libadwaita** thuần GNOME Wayland (đồng bộ Liquid Glass với `MacTahoe-Dark`, icon màu `McMojave-circle` và nút cửa sổ hệ thống), xây dựng trên nền **`7zip 26.06` + `rar`/`unrar` + `tar` + `zstd`**.
 
 ## Tính năng chính
 - **Màn hình Welcome Drop Zone chuyên dụng:** Kéo thả tệp nén để mở ngay, hoặc kéo thả tệp/thư mục thường để tạo gói nén mới. Hiển thị danh sách tệp nén gần đây kèm nút **Giải nén thông minh** 1 chạm.
