@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Arc7
+GenericName=Trình nén và giải nén 7-Zip
+Comment=Trình nén & giải nén 7-Zip chuyên dụng trên GTK4 & Libadwaita
+Exec=@EXEC_PATH@ %F
+Icon=arc7
+Terminal=false
+Categories=Utility;Archiving;Compression;GTK;
+MimeType=application/x-7z-compressed;application/zip;application/x-zip-compressed;application/x-rar;application/vnd.rar;application/x-tar;application/gzip;application/x-xz;application/x-bzip2;application/zstd;application/x-zstd-compressed-tar;application/x-compressed-tar;application/x-xz-compressed-tar;application/x-bzip-compressed-tar;application/x-lzma;application/x-lzma-compressed-tar;application/x-compress;application/x-iso9660-image;application/x-raw-disk-image;application/x-apple-diskimage;application/x-qemu-disk;application/x-virtualbox-vdi;application/x-virtualbox-vhd;application/x-virtualbox-vhdx;application/x-vmdk-disk;application/x-cd-image;application/x-msi;application/vnd.ms-cab-compressed;application/x-ms-wim;application/vnd.debian.binary-package;application/x-rpm;application/x-arj;application/x-lzh-compressed;application/x-cpio;application/vnd.android.package-archive;application/java-archive;application/x-chm;application/x-xar;application/x-squashfs;
+StartupNotify=true

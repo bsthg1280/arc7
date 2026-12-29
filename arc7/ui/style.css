@@ -1,0 +1,831 @@
+/* Giao diện Liquid Glass đồng bộ với Luciole Finder (MacTahoe-Dark + McMojave-circle) */
+
+window.arc7-window {
+    border-radius: 16px;
+}
+
+window.arc7-window.arc7-dark {
+    background-color: rgba(24, 24, 28, 0.90);
+    color: rgba(255, 255, 255, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+window.arc7-window.arc7-light {
+    background-color: rgba(245, 245, 248, 0.92);
+    color: rgba(28, 28, 30, 0.94);
+    border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+window.arc7-window.maximized,
+window.arc7-window.fullscreen {
+    border-radius: 0px;
+    border: none;
+}
+
+/* ── Row 1: Adw.HeaderBar với nút cửa sổ gốc MacTahoe-Dark ────────────────── */
+
+headerbar.luciole-titlebar {
+    background: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+    min-height: 44px;
+    padding: 2px 6px 0 6px;
+}
+
+.active-tab-pill {
+    background-color: #0a84ff;
+    color: #ffffff;
+    border-radius: 999px;
+    padding: 3px 10px 3px 12px;
+    font-size: 0.90em;
+    font-weight: 600;
+    min-height: 26px;
+    box-shadow: 0 2px 10px rgba(10, 132, 255, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+.active-tab-close {
+    min-width: 18px;
+    min-height: 18px;
+    padding: 0;
+    border-radius: 999px;
+    color: rgba(255, 255, 255, 0.88);
+    background: transparent;
+}
+
+.active-tab-close:hover {
+    background-color: rgba(255, 255, 255, 0.22);
+    color: #ffffff;
+}
+
+headerbar.luciole-titlebar button.top-action-pill {
+    min-height: 32px;
+    padding: 0 12px;
+    border-radius: 999px;
+    font-size: 0.86em;
+    font-weight: 500;
+    box-shadow: none;
+    transition: background-color 140ms ease;
+}
+
+.arc7-dark headerbar.luciole-titlebar button.top-action-pill {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    color: rgba(255, 255, 255, 0.90);
+}
+
+.arc7-dark headerbar.luciole-titlebar button.top-action-pill:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.arc7-light headerbar.luciole-titlebar button.top-action-pill {
+    background-color: rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.10);
+    color: rgba(28, 28, 30, 0.90);
+}
+
+.arc7-light headerbar.luciole-titlebar button.top-action-pill:hover {
+    background-color: rgba(0, 0, 0, 0.10);
+}
+
+headerbar.luciole-titlebar button.top-action-pill.primary-pill {
+    background-color: #0a84ff;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+headerbar.luciole-titlebar button.top-action-pill.primary-pill:hover {
+    background-color: #1f8fff;
+}
+
+headerbar.luciole-titlebar button.top-action-pill:disabled {
+    opacity: 0.40;
+}
+
+/* Remove wrapper box styling on Gtk.MenuButton so inner button is a crisp circle */
+headerbar.luciole-titlebar menubutton.top-icon-pill {
+    background: transparent;
+    border: none;
+    padding: 0;
+    box-shadow: none;
+}
+
+headerbar.luciole-titlebar button.top-icon-pill,
+headerbar.luciole-titlebar menubutton.top-icon-pill > button {
+    min-width: 32px;
+    min-height: 32px;
+    padding: 0;
+    border-radius: 999px;
+    box-shadow: none;
+    transition: background-color 140ms ease;
+}
+
+headerbar.luciole-titlebar menubutton.top-icon-pill.has-badge > button {
+    padding: 0 8px;
+}
+
+.arc7-dark headerbar.luciole-titlebar button.top-icon-pill,
+.arc7-dark headerbar.luciole-titlebar menubutton.top-icon-pill > button {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.arc7-dark headerbar.luciole-titlebar button.top-icon-pill:hover,
+.arc7-dark headerbar.luciole-titlebar menubutton.top-icon-pill > button:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.arc7-light headerbar.luciole-titlebar button.top-icon-pill,
+.arc7-light headerbar.luciole-titlebar menubutton.top-icon-pill > button {
+    background-color: rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.10);
+}
+
+.arc7-light headerbar.luciole-titlebar button.top-icon-pill:hover,
+.arc7-light headerbar.luciole-titlebar menubutton.top-icon-pill > button:hover {
+    background-color: rgba(0, 0, 0, 0.10);
+}
+
+headerbar.luciole-titlebar button.top-icon-pill:disabled {
+    opacity: 0.40;
+}
+
+/* ── Row 2: Luciole Navigation & Pill Search Bar ───────────────────────────── */
+
+.luciole-navbar {
+    padding: 4px 12px 8px 12px;
+    background: transparent;
+}
+
+button.nav-circle-btn,
+togglebutton.nav-circle-btn {
+    min-width: 32px;
+    min-height: 32px;
+    padding: 0;
+    border-radius: 999px;
+    background: transparent;
+    border: 1px solid transparent;
+    transition: all 140ms ease;
+}
+
+.arc7-dark button.nav-circle-btn:hover,
+.arc7-dark togglebutton.nav-circle-btn:hover {
+    background-color: rgba(255, 255, 255, 0.09);
+}
+
+.arc7-light button.nav-circle-btn:hover,
+.arc7-light togglebutton.nav-circle-btn:hover {
+    background-color: rgba(0, 0, 0, 0.07);
+}
+
+button.nav-circle-btn.pill-active,
+togglebutton.nav-circle-btn:checked,
+button.nav-circle-btn:checked {
+    background-color: #0a84ff;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 2px 8px rgba(10, 132, 255, 0.30);
+}
+
+.luciole-pill-bar {
+    min-height: 32px;
+    border-radius: 999px;
+    padding: 2px 6px;
+}
+
+.arc7-dark .luciole-pill-bar {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.arc7-light .luciole-pill-bar {
+    background-color: rgba(0, 0, 0, 0.045);
+    border: 1px solid rgba(0, 0, 0, 0.11);
+}
+
+entry.luciole-pill-search {
+    min-height: 32px;
+    border-radius: 999px;
+    padding: 0 10px;
+    box-shadow: none;
+}
+
+.arc7-dark entry.luciole-pill-search {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: rgba(255, 255, 255, 0.94);
+}
+
+.arc7-dark entry.luciole-pill-search:focus-within {
+    border-color: rgba(10, 132, 255, 0.72);
+    background-color: rgba(255, 255, 255, 0.09);
+}
+
+.arc7-light entry.luciole-pill-search {
+    background-color: rgba(0, 0, 0, 0.045);
+    border: 1px solid rgba(0, 0, 0, 0.11);
+    color: rgba(28, 28, 30, 0.94);
+}
+
+.arc7-light entry.luciole-pill-search:focus-within {
+    border-color: rgba(10, 132, 255, 0.72);
+}
+
+entry.luciole-path-entry {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    min-height: 26px;
+    padding: 0 6px;
+}
+
+.segmented-pill {
+    border-radius: 999px;
+    padding: 2px;
+}
+
+.arc7-dark .segmented-pill {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.11);
+}
+
+.arc7-light .segmented-pill {
+    background-color: rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.10);
+}
+
+button.segmented-btn,
+togglebutton.segmented-btn {
+    min-width: 30px;
+    min-height: 28px;
+    padding: 0;
+    border-radius: 999px;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    transition: all 140ms ease;
+}
+
+button.segmented-btn:checked,
+togglebutton.segmented-btn:checked {
+    background-color: #0a84ff;
+    color: #ffffff;
+}
+
+/* ── Floating Glass Cards (Sidebar & Preview Panel) ────────────────────────── */
+
+.floating-glass-card {
+    border-radius: 14px;
+    margin: 0 8px 8px 8px;
+}
+
+.arc7-dark .floating-glass-card {
+    background-color: rgba(42, 42, 46, 0.48);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 8px 24px rgba(0, 0, 0, 0.22);
+}
+
+.arc7-light .floating-glass-card {
+    background-color: rgba(255, 255, 255, 0.68);
+    border: 1px solid rgba(0, 0, 0, 0.09);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.70), 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.arc7-sidebar {
+    padding: 6px 0;
+}
+
+.arc7-sidebar-header {
+    font-size: 0.80em;
+    font-weight: 700;
+    opacity: 0.62;
+    padding: 10px 14px 4px 14px;
+}
+
+.arc7-sidebar-list {
+    background: transparent;
+}
+
+.arc7-sidebar-row {
+    border-radius: 9px;
+    margin: 1px 8px;
+    padding: 6px 10px;
+    background: transparent;
+    transition: background-color 120ms ease;
+}
+
+.arc7-dark .arc7-sidebar-row:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.arc7-light .arc7-sidebar-row:hover {
+    background-color: rgba(0, 0, 0, 0.06);
+}
+
+.arc7-sidebar-row.sidebar-row-active,
+.arc7-sidebar-row.sidebar-row-active:hover {
+    background-color: #0a84ff;
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(10, 132, 255, 0.30);
+}
+
+.arc7-sidebar-row.sidebar-row-active image {
+    color: #ffffff;
+}
+
+/* Disk usage bar inside Sidebar Drives */
+progressbar.drive-usage-bar trough {
+    min-height: 3px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.arc7-light progressbar.drive-usage-bar trough {
+    background-color: rgba(0, 0, 0, 0.12);
+}
+
+progressbar.drive-usage-bar progress {
+    min-height: 3px;
+    border-radius: 999px;
+    background-color: #0a84ff;
+}
+
+progressbar.drive-usage-bar.usage-warn progress {
+    background-color: #ff453a;
+}
+
+.arc7-sidebar-row.sidebar-row-active progressbar.drive-usage-bar trough {
+    background-color: rgba(255, 255, 255, 0.32);
+}
+
+.arc7-sidebar-row.sidebar-row-active progressbar.drive-usage-bar progress {
+    background-color: #ffffff;
+}
+
+/* ── Main File Pane & ColumnView ───────────────────────────────────────────── */
+
+.pane-container {
+    background: transparent;
+    border-top: 2px solid transparent;
+    margin: 0 4px 8px 4px;
+    transition: border-color 160ms ease;
+}
+
+.pane-container.active-pane-dual {
+    border-top: 2px solid #0a84ff;
+}
+
+.pane-toolbar {
+    padding: 4px 6px 6px 6px;
+    background: transparent;
+}
+
+.breadcrumb-box {
+    background: transparent;
+    padding: 0;
+}
+
+button.crumb-button {
+    min-height: 24px;
+    padding: 0 7px;
+    border-radius: 999px;
+    font-size: 0.90em;
+    background: transparent;
+}
+
+.arc7-dark button.crumb-button:hover {
+    background-color: rgba(255, 255, 255, 0.10);
+}
+
+.arc7-light button.crumb-button:hover {
+    background-color: rgba(0, 0, 0, 0.08);
+}
+
+.crumb-sep {
+    opacity: 0.38;
+    font-size: 0.85em;
+}
+
+button.archive-crumb {
+    background-color: rgba(10, 132, 255, 0.22);
+    color: #5eb0ff;
+    font-weight: 600;
+}
+
+.arc7-light button.archive-crumb {
+    color: #0066cc;
+}
+
+.archive-banner {
+    background-color: rgba(10, 132, 255, 0.12);
+    border: 1px solid rgba(10, 132, 255, 0.26);
+    border-radius: 10px;
+    padding: 5px 12px;
+    margin: 0 4px 6px 4px;
+    font-size: 0.86em;
+}
+
+columnview.arc7-column-view,
+columnview.arc7-column-view listview {
+    background: transparent;
+}
+
+columnview.arc7-column-view header button {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 6px 8px;
+    font-size: 0.86em;
+    font-weight: 600;
+    opacity: 0.72;
+}
+
+.arc7-dark columnview.arc7-column-view header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.arc7-light columnview.arc7-column-view header {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+columnview.arc7-column-view listview row {
+    min-height: 34px;
+    border-radius: 8px;
+    margin: 1px 4px;
+    padding: 0 4px;
+    background: transparent;
+    transition: background-color 110ms ease;
+}
+
+.arc7-dark columnview.arc7-column-view listview row:hover {
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+.arc7-light columnview.arc7-column-view listview row:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+columnview.arc7-column-view listview row:selected {
+    background-color: rgba(10, 132, 255, 0.28);
+    color: inherit;
+}
+
+columnview.arc7-column-view listview row:selected:focus {
+    background-color: rgba(10, 132, 255, 0.36);
+}
+
+.cell-mono {
+    font-family: monospace;
+    font-size: 0.90em;
+    font-variant-numeric: tabular-nums;
+}
+
+.cell-dim {
+    opacity: 0.70;
+    font-size: 0.90em;
+}
+
+.ratio-pill {
+    font-family: monospace;
+    font-size: 0.78em;
+    font-weight: 600;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background-color: rgba(48, 209, 88, 0.16);
+    color: #30d158;
+}
+
+.ratio-pill-warn {
+    background-color: rgba(255, 159, 10, 0.18);
+    color: #ff9f0a;
+}
+
+/* ── Floating Preview Card (Right) ─────────────────────────────────────────── */
+
+.preview-card {
+    padding: 12px 14px;
+}
+
+.preview-thumb-frame {
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background-color: rgba(0, 0, 0, 0.18);
+}
+
+.preview-meta-row {
+    font-size: 0.85em;
+}
+
+.preview-meta-key {
+    opacity: 0.58;
+}
+
+button.preview-action-pill {
+    min-height: 32px;
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 0.88em;
+    font-weight: 500;
+}
+
+.arc7-dark button.preview-action-pill {
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: rgba(255, 255, 255, 0.94);
+}
+
+.arc7-dark button.preview-action-pill:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.arc7-light button.preview-action-pill {
+    background-color: rgba(0, 0, 0, 0.06);
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    color: rgba(28, 28, 30, 0.94);
+}
+
+.arc7-light button.preview-action-pill:hover {
+    background-color: rgba(0, 0, 0, 0.11);
+}
+
+button.preview-action-pill.primary {
+    background-color: #0a84ff;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+button.preview-action-pill.primary:hover {
+    background-color: #1f8fff;
+}
+
+/* ── Badges, Inspector, Tasks & Dialog helpers ─────────────────────────────── */
+
+.badge-pill {
+    font-size: 0.76em;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.09);
+}
+
+.arc7-light .badge-pill {
+    background-color: rgba(0, 0, 0, 0.07);
+}
+
+.badge-accent {
+    background-color: rgba(10, 132, 255, 0.20);
+    color: #5eb0ff;
+}
+
+.arc7-light .badge-accent {
+    color: #0066cc;
+}
+
+.badge-solid {
+    background-color: rgba(48, 209, 88, 0.16);
+    color: #30d158;
+}
+
+.badge-locked {
+    background-color: rgba(255, 159, 10, 0.18);
+    color: #ff9f0a;
+}
+
+.inspector-bar {
+    background: transparent;
+    padding: 0 14px 8px 14px;
+    font-size: 0.82em;
+    opacity: 0.80;
+}
+
+.task-card {
+    background-color: @card_bg_color;
+    border-radius: 10px;
+    padding: 10px 12px;
+    border: 1px solid alpha(@borders, 0.7);
+}
+
+.task-badge {
+    font-size: 0.72em;
+    font-weight: 700;
+    min-width: 18px;
+    min-height: 18px;
+    padding: 0 5px;
+    border-radius: 999px;
+    background-color: #0a84ff;
+    color: #ffffff;
+}
+
+.preset-btn {
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 0.88em;
+    font-weight: 600;
+}
+
+.hash-match-ok {
+    color: #30d158;
+    font-weight: 600;
+}
+
+.hash-match-fail {
+    color: #ff453a;
+    font-weight: 600;
+}
+
+.log-view {
+    font-family: monospace;
+    font-size: 0.85em;
+    padding: 8px;
+    background-color: alpha(@window_fg_color, 0.04);
+    border-radius: 8px;
+}
+
+/* ── Dedicated Archiver: Welcome Drop Zone, Tabs, Stats & Code Preview ─────── */
+
+.welcome-drop-card {
+    padding: 36px 32px 28px 32px;
+    border-radius: 20px;
+}
+
+.arc7-dark .welcome-drop-card {
+    border: 1.5px dashed rgba(255, 255, 255, 0.18);
+}
+
+.arc7-light .welcome-drop-card {
+    border: 1.5px dashed rgba(0, 0, 0, 0.16);
+}
+
+.welcome-drop-card.welcome-drop-zone-active {
+    border: 2px dashed #0a84ff;
+    background-color: rgba(10, 132, 255, 0.14);
+}
+
+.welcome-recent-card {
+    padding: 6px 0 8px 0;
+}
+
+menubutton.welcome-create-pill {
+    background: transparent;
+    border: none;
+    padding: 0;
+    box-shadow: none;
+}
+
+menubutton.welcome-create-pill > button {
+    min-height: 32px;
+    border-radius: 999px;
+    padding: 0 14px;
+    font-size: 0.88em;
+    font-weight: 500;
+}
+
+.arc7-dark menubutton.welcome-create-pill > button {
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: rgba(255, 255, 255, 0.94);
+}
+
+.arc7-dark menubutton.welcome-create-pill > button:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.arc7-light menubutton.welcome-create-pill > button {
+    background-color: rgba(0, 0, 0, 0.06);
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    color: rgba(28, 28, 30, 0.94);
+}
+
+.archive-tab-strip {
+    padding: 2px 12px 6px 12px;
+    background: transparent;
+}
+
+.archive-tab-pill {
+    border-radius: 999px;
+    padding: 2px 4px 2px 10px;
+    min-height: 28px;
+    transition: all 140ms ease;
+}
+
+.arc7-dark .archive-tab-pill {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.arc7-light .archive-tab-pill {
+    background-color: rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.10);
+}
+
+.archive-tab-pill.active-tab {
+    background-color: #0a84ff;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    box-shadow: 0 2px 10px rgba(10, 132, 255, 0.28);
+}
+
+button.archive-tab-select {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0 4px 0 0;
+    min-height: 24px;
+    font-size: 0.87em;
+    font-weight: 600;
+    color: inherit;
+}
+
+button.archive-tab-close {
+    min-width: 20px;
+    min-height: 20px;
+    padding: 0;
+    border-radius: 999px;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    color: inherit;
+    opacity: 0.78;
+}
+
+button.archive-tab-close:hover {
+    opacity: 1;
+    background-color: rgba(255, 255, 255, 0.22);
+}
+
+.archive-nav-strip {
+    padding: 0 6px 8px 6px;
+}
+
+.archive-stats-card {
+    padding: 12px 12px 10px 12px;
+    margin: 6px 8px 2px 8px;
+    border-radius: 11px;
+}
+
+.arc7-dark .archive-stats-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.arc7-light .archive-stats-card {
+    background-color: rgba(0, 0, 0, 0.04);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+progressbar.ratio-progress-bar trough {
+    min-height: 5px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.arc7-light progressbar.ratio-progress-bar trough {
+    background-color: rgba(0, 0, 0, 0.12);
+}
+
+progressbar.ratio-progress-bar progress {
+    min-height: 5px;
+    border-radius: 999px;
+    background-color: #30d158;
+}
+
+progressbar.ratio-progress-bar.usage-warn progress {
+    background-color: #ff9f0a;
+}
+
+.preview-code-box {
+    font-family: monospace;
+    font-size: 0.78em;
+    padding: 8px;
+    background: transparent;
+}
+
+headerbar.luciole-titlebar menubutton.extract-drop-btn {
+    background: transparent;
+    border: none;
+    padding: 0;
+    box-shadow: none;
+}
+
+headerbar.luciole-titlebar menubutton.extract-drop-btn > button {
+    min-width: 28px;
+    min-height: 32px;
+    padding: 0 4px;
+    border-radius: 999px;
+    background-color: rgba(10, 132, 255, 0.24);
+    border: 1px solid rgba(10, 132, 255, 0.42);
+    color: #ffffff;
+    box-shadow: none;
+}
+
+headerbar.luciole-titlebar menubutton.extract-drop-btn > button:hover {
+    background-color: rgba(10, 132, 255, 0.36);
+}
+
+.arc7-light headerbar.luciole-titlebar menubutton.extract-drop-btn > button {
+    color: #0066cc;
+}
